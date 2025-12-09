@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>AnimeVerse</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+	<!--[if IE 7]>
+		<link rel="stylesheet" href="css/ie7.css" type="text/css">
+	<![endif]-->
+</head>
+<body>
+	<div class="header">
+		<div>
+			<a href="index.html" id="logo"><img src="/Users/khuvitur/Documents/highfashion/images/AnimeVerse Logo.png" alt="logo"></a>
+			<ul>
+				<li class="selected">
+					<a href="index.html">Home</a>
+				</li>
+				<li>
+					<a href="collections.html">Ranking</a>
+				</li>
+				<li>
+					<a href="about.html">About</a>
+				</li>
+				<li>
+					<a href="contact.html">Contact</a>
+				</li>
+			</ul>
+		</div>
+		<div class="featured">
+			<img src="images/bg-absolute.png" alt="">
+			<div>
+				<div>
+        			<h3>My All-Time Anime Rankings</h3>
+        			<p class="subtitle">Personal picks, short descriptions, and fan thoughts.</p>
+        			<a href="collections.html">See My Top Anime</a>
+			</div>
+		</div>
+	</div>
+	<div class="body">
+		<div>
+			<div style="padding: 15px; font-size: 18px; font-weight: bold; text-align: left;">
+				Original Template: 
+				<a href="https://freewebsitetemplates.com/preview/highfashion/" target="_blank">
+					Original Template
+				</a>
+			<!-- Visible JS function: quick quiz on the front page -->
+			<section class="interactive">
+				<h2>Which anime fits your mood right now?</h2>
+				<p>Enter a mood to get a personalized anime recommendation.</p>
+        		<input type="text" id="moodInput" placeholder="Type a word like 'intense', 'fun', 'dark'..." aria-label="mood input">
+        		<button onclick="matchByMood()">Find Match</button>
+        		<p id="moodResult" style="margin-top:12px;font-weight:600"></p>
+      		</section>
+			<script>
+	  			function matchByMood() {
+					const mood = document.getElementById('moodInput').value.toLowerCase();
+					let result = '';
+
+					if (mood.includes('intense')) {
+		  				result = 'You might enjoy "Attack on Titan" for its gripping storyline and action-packed scenes.';
+					} else if (mood.includes('fun')) {
+		  				result = 'How about "My Hero Academia"? It\'s full of humor and exciting hero adventures!';
+					} else if (mood.includes('dark')) {
+		  				result = 'Consider watching "Death Note" for its thrilling and dark narrative.';
+					} else if (mood.includes('romantic')) {
+		  				result = 'You may like "Your Lie in April" for its beautiful blend of romance and music.';
+					} else if (mood.includes('adventure')) {
+		  				result = 'Check out "Fullmetal Alchemist: Brotherhood" for an epic adventure with deep themes.';
+					} else if (mood.includes('comedy')) {
+		  				result = 'Try "One Punch Man" for a hilarious take on the superhero genre!';
+					} else {
+		  				result = 'Tough one, try browsing the Rankings page to explore all picks.';
+					}
+
+					document.getElementById('moodResult').innerText = result;
+	  			}
+			</script>
+			<hr>
+			</div>
+			
+			<h2>Welcome to My Anime Fan Page</h2>
+			<p>This site lists my personal ranking of anime shows I love. Browse the rankings to see short notes about why each series is here.</p>
+			<p>I hope you enjoy the content as much as I do!</p>
+			
+			<ul class="teaser-list">
+				<li>
+					<a href="collections.html"><img src="/Users/khuvitur/Documents/highfashion/images/anime_aot.jpg" alt="Attack on Titan"></a> <a href="collections.html">1. Attack on Titan</a>
+				</li>
+				<li>
+					<a href="collections.html"><img src="/Users/khuvitur/Documents/highfashion/images/anime_codegeass.jpg" alt="Code Geass"></a> <a href="collections.html">2. Code Geass</a>
+				</li>
+				<li>
+					<a href="collections.html"><img src="/Users/khuvitur/Documents/highfashion/images/anime_tanya.jpg" alt="The Saga of Tanya the Evil"></a> <a href="collections.html">3. The Saga of Tanya the Evil</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<div class="footer">
+    	<div>
+    		<p>Student ID: 25224545 — Name: Khuvitur Nyamgombo</p>
+        	<div class="connect">
+            	<a href="https://www.instagram.com/elk_elhaz?igsh=ZTdlbGtvemhmb3lw&utm_source=qr" target="_blank" >Instagram</a>
+        		<a href="https://www.facebook.com/share/1BxLWmN1PZ/?mibextid=wwXIfr" target="_blank" >Facebook</a>
+        	</div>
+    	</div>
+	</div>
+</body>
+</html>
